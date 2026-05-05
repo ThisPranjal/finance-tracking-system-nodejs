@@ -1,0 +1,39 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --primary: #6c47ff;
+  --primary-light: #ede9ff;
+  --primary-dark: #5233e0;
+  --bg: #f8f9ff;
+  --white: #ffffff;
+  --border: #e8eaf0;
+  --text: #1a1a2e;
+  --text-muted: #7c7c99;
+  --text-light: #b0b0c8;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow: 0 4px 16px rgba(108,71,255,0.08);
+  --shadow-lg: 0 8px 32px rgba(108,71,255,0.12);
+  --radius: 14px;
+  --radius-sm: 8px;
+  --font: 'Plus Jakarta Sans', sans-serif;
+  --sidebar-w: 260px;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+button { font-family: var(--font); cursor: pointer; }
+input { font-family: var(--font); }
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }

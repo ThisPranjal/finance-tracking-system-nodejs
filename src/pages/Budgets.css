@@ -1,0 +1,49 @@
+.budgets-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.create-budget-card {
+  background: var(--white);
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.18s;
+  min-height: 130px;
+}
+
+.create-budget-card:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.create-plus {
+  font-size: 28px;
+  color: var(--primary);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.create-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.create-budget-card:hover .create-label {
+  color: var(--primary);
+}
+
+@media (max-width: 900px) {
+  .budgets-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .budgets-grid { grid-template-columns: 1fr; }
+}

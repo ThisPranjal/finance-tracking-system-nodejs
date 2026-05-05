@@ -1,0 +1,68 @@
+.budget-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: all 0.18s;
+  box-shadow: var(--shadow-sm);
+}
+
+.budget-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+  border-color: var(--primary-light);
+}
+
+.budget-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.budget-emoji-wrap {
+  width: 42px;
+  height: 42px;
+  background: var(--bg);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.budget-emoji { font-size: 22px; }
+
+.budget-info { flex: 1; }
+.budget-name { font-size: 15px; font-weight: 600; color: var(--text); }
+.budget-items { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+.budget-amount {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.budget-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.budget-remaining.over { color: var(--danger); }
+
+.progress-bar {
+  height: 7px;
+  background: var(--primary-light);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
